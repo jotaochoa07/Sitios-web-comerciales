@@ -1,6 +1,6 @@
 # Andrés Pérez · Proyecto insignia
 
-**Estado:** concepto rector A · Hacer espacio aprobado por Jota. Storyboard de scroll y prototipo Motion V1 aprobados; Experiencia V2 completa implementada y pendiente de revisión; sitio aún no publicado. V1 descartada como base visual.
+**Estado:** concepto rector A · Hacer espacio aprobado por Jota. Storyboard de scroll y prototipo Motion V1 aprobados; Experiencia V3 implementada con refinamiento editorial y pendiente de revisión; sitio aún no publicado. V1 descartada como base visual.
 
 ## Objetivo
 
@@ -11,6 +11,7 @@ Construir un sitio de autor para psicología y terapia que sea memorable, humano
 - [Storyboard de scroll V1 · Hacer espacio](STORYBOARD_SCROLL_V1.md)
 - [Checkpoint Motion V1 · prototipo y QA](MOTION_V1_CHECKPOINT.md)
 - [Checkpoint Experiencia V2](EXPERIENCIA_V2_CHECKPOINT.md)
+- [Checkpoint Experiencia V3](EXPERIENCIA_V3_CHECKPOINT.md)
 - [Lineamientos compartidos](../ESTANDAR_CREATIVO.md)
 
 ## Avance
@@ -24,7 +25,8 @@ Construir un sitio de autor para psicología y terapia que sea memorable, humano
 - [x] Producir prototipo de hero + transición y activos conceptuales Motion V1.
 - [x] Aprobar storyboard de scroll y prueba de hero (Motion V1).
 - [x] Construir el prototipo completo de seis escenas y probar navegación responsive en Chrome (V2).
-- [ ] Revisar y aprobar Experiencia V2 con Jota.
+- [x] Refinar el encuentro, el movimiento y la navegación (V3); verificar desktop y vistas móviles.
+- [ ] Revisar y aprobar Experiencia V3 con Jota.
 - [ ] Completar activos autorizados (retrato auténtico y contenido).
 - [ ] Confirmar contenido profesional, fotografía y canales de agenda.
 - [ ] Implementar integración real y realizar auditoría integral antes de publicación.
