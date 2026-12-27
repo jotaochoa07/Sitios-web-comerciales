@@ -1,6 +1,6 @@
 # Andrés Pérez · Proyecto insignia
 
-**Estado:** concepto rector A · Hacer espacio aprobado por Jota. Storyboard de scroll y prototipo Motion V1 aprobados; Experiencia V3 refinada; estructura completa V4 implementada conforme a arquitectura de la propuesta y pendiente de revisión; sitio aún no publicado. V1 descartada como base visual.
+**Estado:** concepto rector A · Hacer espacio aprobado por Jota. Storyboard de scroll y prototipo Motion V1 aprobados; Experiencia V3 refinada; estructura V4.1 completada; V5 refinada por Astra según las cinco intervenciones aprobadas y pendiente de revisión de Jota; sitio aún no publicado. V1 descartada como base visual.
 
 ## Objetivo
 
@@ -13,6 +13,7 @@ Construir un sitio de autor para psicología y terapia que sea memorable, humano
 - [Checkpoint Experiencia V2](EXPERIENCIA_V2_CHECKPOINT.md)
 - [Checkpoint Experiencia V3](EXPERIENCIA_V3_CHECKPOINT.md)
 - [Checkpoint Estructura V4](ESTRUCTURA_V4_CHECKPOINT.md)
+- [Checkpoint Experiencia V5](EXPERIENCIA_V5_CHECKPOINT.md)
 - [Lineamientos compartidos](../ESTANDAR_CREATIVO.md)
 
 ## Avance
@@ -28,8 +29,9 @@ Construir un sitio de autor para psicología y terapia que sea memorable, humano
 - [x] Construir el prototipo completo de seis escenas y probar navegación responsive en Chrome (V2).
 - [x] Refinar el encuentro, el movimiento y la navegación (V3); verificar desktop y vistas móviles.
 - [x] Completar la estructura V4 según la arquitectura de la propuesta, con landing demostrativa independiente y revisión inicial.
-- [ ] Revisar y aprobar estructura V4 con Jota.
-- [ ] Optimización artística y técnica con Astra; QA integral.
+- [x] Aprobar alcance de refinamiento V5 con Jota (A1, A2, A3, A5 y A6).
+- [x] Implementar refinamiento V5 con Astra y comprobar Chrome desktop/móvil emulado; V4.1 preservada.
+- [ ] Revisar V5 con Jota; QA integral de rendimiento, accesibilidad y dispositivos físicos.
 - [ ] Completar activos autorizados (retrato auténtico y contenido).
 - [ ] Confirmar contenido profesional, fotografía y canales de agenda.
 - [ ] Implementar integración real y realizar auditoría integral antes de publicación.
