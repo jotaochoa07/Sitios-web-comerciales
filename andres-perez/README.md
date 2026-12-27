@@ -1,6 +1,6 @@
 # Andrés Pérez · Proyecto insignia
 
-**Estado:** concepto rector A · Hacer espacio aprobado por Jota. Storyboard de scroll y prototipo Motion V1 listos para revisión; sitio completo aún no aprobado. V1 descartada como base visual.
+**Estado:** concepto rector A · Hacer espacio aprobado por Jota. Storyboard de scroll y prototipo Motion V1 aprobados; Experiencia V2 completa implementada y pendiente de revisión; sitio aún no publicado. V1 descartada como base visual.
 
 ## Objetivo
 
@@ -10,6 +10,7 @@ Construir un sitio de autor para psicología y terapia que sea memorable, humano
 - [Exploración visual V1: tres conceptos](EXPLORACION_CONCEPTOS_V1.md)
 - [Storyboard de scroll V1 · Hacer espacio](STORYBOARD_SCROLL_V1.md)
 - [Checkpoint Motion V1 · prototipo y QA](MOTION_V1_CHECKPOINT.md)
+- [Checkpoint Experiencia V2](EXPERIENCIA_V2_CHECKPOINT.md)
 - [Lineamientos compartidos](../ESTANDAR_CREATIVO.md)
 
 ## Avance
@@ -21,10 +22,12 @@ Construir un sitio de autor para psicología y terapia que sea memorable, humano
 - [x] Explorar propuestas de concepto general diferenciadas, incluyendo desktop y móvil (láminas conceptuales V1).
 - [x] Aprobar concepto con Jota: Hacer espacio, capas, luz natural y sombras, motion sutil.
 - [x] Producir prototipo de hero + transición y activos conceptuales Motion V1.
-- [ ] Aprobar storyboard de scroll y prueba de hero.
+- [x] Aprobar storyboard de scroll y prueba de hero (Motion V1).
+- [x] Construir el prototipo completo de seis escenas y probar navegación responsive en Chrome (V2).
+- [ ] Revisar y aprobar Experiencia V2 con Jota.
 - [ ] Completar activos autorizados (retrato auténtico y contenido).
 - [ ] Confirmar contenido profesional, fotografía y canales de agenda.
-- [ ] Implementar y auditar en navegador real.
+- [ ] Implementar integración real y realizar auditoría integral antes de publicación.
 - [ ] Publicar después de aprobación y documentar resultados verificados como caso de éxito.
 
 No se publican aquí los documentos comerciales, fotografías, bocetos con rostro ni datos de contacto: el repositorio es público en este checkpoint. Conservar en destino privado hasta confirmar permiso y visibilidad.
