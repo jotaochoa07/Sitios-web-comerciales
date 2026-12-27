@@ -1,5 +1,5 @@
 # Dirección conceptual · Andrés Pérez
-Checkpoint: 27 de diciembre de 2026. **Exploración, no aprobación final.**
+Checkpoint: 27 de diciembre de 2026. **Concepto rector A · Hacer espacio aprobado por Jota. Ejecución y copy aún en revisión.**
 
 ## Norte creativo
 
@@ -7,19 +7,19 @@ Una experiencia digital de autor que comunique profesionalismo, serenidad, human
 
 La página es un recorrido narrativo y visual: concepto global primero, coreografía y detalles después. La sofisticación no depende de saturar de efectos ni de aparentar un lujo inaccesible.
 
-## Hipótesis de concepto (para explorar, no aprobadas)
+## Hipótesis exploradas (histórico)
 
 - **El espacio interior:** arquitectura, luz y profundidad; un encuentro humano integrado en una escena conceptual.
 - **Las capas del ser:** transparencias, capas y revelación como metáfora de introspección.
 - **El encuentro:** retrato editorial de autor, cercanía y protagonismo de la persona.
 
-Son universos de exploración, todavía no hemos elegido uno. El texto «Un espacio para mirar hacia dentro» es una hipótesis, no copy final ni afirmación clínica.
+Se eligió la ruta A, evolución de El espacio interior: **Hacer espacio para ti**. La frase es una dirección conceptual, no copy final ni afirmación clínica. La web expresa el paso hacia un espacio de tranquilidad donde mirar las propias sombras. Luz natural, arquitectura, capas, verdes, oliva y tonos tierra crean continuidad.
 
 ## Hero: intención de interacción
 
 La experiencia puede inspirarse en la inmersión de Atelier, pero debe nacer de una metáfora propia. Movimiento sutil, pausado y controlado. Jota sugirió ejemplos —no requisitos—: un diván, una capa de vegetación, una lámpara, luz o letras. Evaluar estos recursos solamente después de definir el concepto; no coleccionarlos todos.
 
-Evitar la recreación del cursor-reveal de Agente Jota, arcos o contenedores para el retrato y cualquier movimiento artificial de rostro. Los espacios conceptuales no se presentan como consultorio real; usar fotografía auténtica autorizada y cuidar fidelidad facial.
+Evitar la recreación del cursor-reveal de Agente Jota, arcos o contenedores para el retrato y cualquier movimiento artificial de rostro. Sí se permiten y exploran arcos, columnas y vegetación como capas de una escena arquitectónica inmersiva; no son marcos decorativos. El scroll puede dar sensación de atravesar el espacio, con armonía de luces y sombras. Los espacios conceptuales no se presentan como consultorio real; usar fotografía auténtica autorizada y cuidar fidelidad facial.
 
 ## Recorrido (provisional)
 
@@ -41,4 +41,4 @@ Oliva natural (pendiente de validación final):
 
 ## Próxima puerta de aprobación
 
-Presentar conceptos visuales distintos con una descripción emocional, metáfora central, escena hero, desktop/móvil y un gesto de motion. Antes de programar o fijar un objeto, Jota elige la dirección global. Los activos y el contenido profesional se validan posteriormente. No anunciar resultados de conversión antes de medirlos.
+Concepto global elegido. Presentar [storyboard de scroll V1](STORYBOARD_SCROLL_V1.md), refinar y probar el hero por capas, y aprobar composición y motion antes de programar. Los activos y el contenido profesional se validan posteriormente. No anunciar resultados de conversión antes de medirlos.
